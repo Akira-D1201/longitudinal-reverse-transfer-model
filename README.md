@@ -48,5 +48,7 @@ The model predicts that L3-to-L1 inhibition does **not** emerge gradually, but r
 Wenjing DUAN
 
 ## License
+This project is shared for academic portfolio and research transparency purposes.
+If you use or adapt this code, please cite this repository.
 
 This project is for academic portfolio purposes.
